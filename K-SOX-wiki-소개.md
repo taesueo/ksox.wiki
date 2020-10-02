@@ -2,10 +2,10 @@ Welcome to the k-sox wiki!
 
 내부회계관리제도에 대한 내용를 정리하는 공간입니다. 
 
-[[Compliance]]
+==Compliance==
 *외부감사법
 
-[[regulation]]
+==regulation==
 
 * 내부회계관리제도 개념체계(Internal control Framework)
 **(A) 내부회계관리제도 설계와 운영에 관한 개념체계
@@ -19,4 +19,4 @@ Welcome to the k-sox wiki!
 ** 내부회계관리제도 감사기준서
 ** 실무지침
 
-[[history]]
+==history==
